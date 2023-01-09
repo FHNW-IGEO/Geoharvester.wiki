@@ -30,7 +30,7 @@ Stm: A software transactional memory library
 
 Tidytext: Text processing with pandas DataFrames.
 
-### Translations
+# Translations
 
 translate-toolkit: Useful localization tools with Python API for building localization & translation systems
 
