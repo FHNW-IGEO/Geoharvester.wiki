@@ -137,7 +137,6 @@ FHNW:
 
   - > ~~11.1.2023 0830 Teams . \> Dave will send invites~~
 
-###
 ### Meeting 11.01.2023 0830-0900
 
 *Microsoft Teams meeting*
@@ -181,10 +180,50 @@ swisstopo:
 FHNW:
 
 - [ ] Anforderung Hosting : welche EC2 Instanz wird benötigt?
-- [ ] Gov Hackaton: FAST API oder ähnliche Idee weitereentwickelen
+- [ ] Gov Hackaton: FAST API oder ähnliche Idee weitereentwickeln
 
 > Next meeting:
 
   - > 23.1.2023 1400Teams 
 
 
+### Meeting 23.01.2023 1400-1430
+
+*Microsoft Teams meeting*
+siehe Einladung
+
+*Participants :*
+FHNW: 
+- [ ] Pia Bereuther 
+- [ ] Fiona Tiefenbacher 
+- [ ] Friedrich Striewski 
+
+swisstopo:
+- [ ] David Oesch
+- [ ] Pasquale Di Donato
+- [ ] Tanja Humar
+
+*Status*
+
+KOGIS:
+
+- 
+
+FHNW:
+
+-
+
+*Next Steps:*
+
+swisstopo:
+
+- [ ] tbd
+
+FHNW:
+
+- [ ] tbd
+
+
+*Next meeting:*
+
+-23.1.2023 1400 Teams 
