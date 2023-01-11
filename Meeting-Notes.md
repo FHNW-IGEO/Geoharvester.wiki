@@ -1,0 +1,190 @@
+### Kick off meeting 07.12.2022 0830-1000
+
+*Microsoft Teams meeting*
+
+*Participants :*
+
+*swisstopo:*
+
+*David Oesch PL*
+
+*Pasquale Di Donato Tech PL ( Master of metadata and services…)*
+
+*Pascal Barth FrontEnd map.geo.admin.ch swisstopo*
+
+*Tanja Humar Metadata specialist swisstopo*
+
+*Oliver Katsikas Intern Metadata Team Geocat*
+
+*Raphaelle Arnaud PL Metadata Team Geocat*
+
+*Benoît Regamey Tech Metadata Team Geocat*
+
+*FHNW:*
+
+*Pia Bereuther Lead / Geomatik*
+
+*Fiona Tiefenbacher WissAssistent (50%)*
+
+*Friedrich Striewski Entwickler*
+
+**Agenda items:**
+
+  - > Welcome & Roles (David)
+
+  - > Short introduction participants (all)
+
+  - > Agenda overview
+
+  - > Short introduction project
+
+  - > Contract: status
+
+**Intro:**
+
+  - > Goals and content of the project
+    
+      - > Context and scope 5 min (David / Pasquale)
+        
+          - > “Where it started”:
+            > [<span class="underline">https://github.com/GeoUnconference/discussions/discussions/38</span>](https://github.com/GeoUnconference/discussions/discussions/38)
+        
+          - > “How it is going”: POC
+            > [<span class="underline">https://github.com/davidoesch/geoservice\_harvester\_poc</span>](https://github.com/davidoesch/geoservice_harvester_poc)
+
+> Der Projekt scope wird auf diesen zwei Anwendungsfällen sein
+
+  - > “Where it could” go
+    
+    1.  > **H2M
+        > [<span class="underline">https://ilimodels.ch</span>](https://ilimodels.ch)**
+        
+          - > Ziel SEO Unterstützung
+        
+          - > Funktion Aggregiertes GetCapabilities aus den
+            > verschiedenen Diensten übernommen
+    
+    2.  > **M2M API
+        > [<span class="underline">https://ilimodels.ch/api/index.html</span>](https://ilimodels.ch/api/index.html)**
+
+  - > Mögliche Nutzung der Ergebnisse:
+    
+    1.  > **Map.geo.admin.ch:** Bereitstellung Schnittstelle/ Datensatz
+        > um bei map.geo.admin.ch das [<span class="underline">Import
+        > Interface</span>](https://help.geo.admin.ch/?ids=62) durch
+        > einen Layertree mit Kantonen/ Organisationen - topics ( einen
+        > Katalog) “Drittanbieter” zu ersetzen und in der Suche
+        > map.geo.admin.ch die einzelnen Layer auffindbar machen,
+
+> Out Of Scope
+
+2.  > Beantwortung von Fragen der Bürger mit Raumbezug (Bot) zb analog
+    
+      - > Mit NLP : [<span class="underline">INODE Open Data
+        > Dialog</span>](https://marketplace.eosc-portal.eu/services/inode-open-data-dialog)
+        > ermöglicht es Nutzern, Datensätze in NLP zu erkunden. Der
+        > Dienst nimmt in Englisch formulierte Datenanfragen entgegen
+        > (wandelt diese in SQL um) und liefert eine Ergebnistabelle
+        > zusammen mit einer Erklärung in NLP, was das System verstanden
+        > hat. Angesichts der Mehrdeutigkeit der natürlichen Sprache
+        > kann es vorkommen, dass Benutzeranfragen missverstanden
+        > werden. In diesem Fall können die Benutzer ihre Anfrage
+        > umformulieren und erneut stellen, so dass ein Dialog mit dem
+        > System entsteht, bis sie das gewünschte Ergebnis erhalten
+    
+      - > Mit NLP: Algorithmus formt die Frage um und stellt seine
+        > Ergebnisse für verschiedene Kategorien zusammen:
+    
+      - > [<span class="underline">EOSC Search Service
+        > (eosc-portal.eu)</span>](https://search.eosc-portal.eu/)
+
+**Status**
+
+  - > KOGIS:
+    
+      - > ~~Vertrag erstellt und signed~~
+
+  - > FHNW:
+    
+      - > ~~Vertrag übermittelt~~
+
+  - 
+**Next Steps:**
+
+swisstopo:
+
+  -   - > ~~Vacation: Spreadsheet :
+        > *[<span class="underline">https://docs.google.com/spreadsheets/d/1NbxX66SkRSnbT0EYixfS5kWlgupG17-Al7ep0rfLhDE/edit\#gid=0</span>](https://docs.google.com/spreadsheets/d/1NbxX66SkRSnbT0EYixfS5kWlgupG17-Al7ep0rfLhDE/edit#gid=0)*~~
+    
+      - > *Teams: -\> Projektlink für Chat*
+
+FHNW:
+
+  - > Start: D1
+
+  - > Github repo erstellen und invites versenden
+
+  - > Arbeitsmethode
+    
+      - > Sprints: to be defined
+    
+      - > INfo Fluss Weekly /biweekly
+
+  - > *Holidays
+    > [<span class="underline">https://docs.google.com/spreadsheets/d/1NbxX66SkRSnbT0EYixfS5kWlgupG17-Al7ep0rfLhDE/edit\#gid=0</span>](https://docs.google.com/spreadsheets/d/1NbxX66SkRSnbT0EYixfS5kWlgupG17-Al7ep0rfLhDE/edit#gid=0)*
+
+> Next meeting:
+
+  - > ~~11.1.2023 0830 Teams . \> Dave will send invites~~
+
+###
+### Meeting 11.01.2023 0830-0900
+
+*Microsoft Teams meeting*
+
+*Participants :*
+FHNW: 
+Pia Bereuther 
+Fiona Tiefenbacher 
+Friedrich Striewski 
+
+swisstopo:
+David Oesch
+Pasquale Di Donato
+Tanja Humar
+
+
+**Status**
+
+  - > KOGIS:
+    
+      - > keine news
+
+  - > FHNW:
+    
+      - > Status Arbeit: Link slides @pia
+         -  Feedback von swisstopo
+               - JSON-LD fuer SEO optimal 
+               - uU HTML supported analog zu OGC API für front, mit Metatags basierend auf schema.org
+         -  Operation auf FHNW Infra oder swisstopo Infra  ?
+               - swisstopo infra für Prod, simple analog MeteoSchweiz POC
+         - Gov Hackaton:
+	       - FAST API als Idee
+
+  - 
+**Next Steps:**
+
+swisstopo:
+
+- [ ] Inhalt : Datenmodell Response Anforderung: Sample request erstellen
+
+FHNW:
+
+- [ ] Anforderung Hosting : welche EC2 Instanz wird benötigt?
+- [ ] Gov Hackaton: FAST API oder ähnliche Idee weitereentwickelen
+
+> Next meeting:
+
+  - > 23.1.2023 1400Teams 
+
+
