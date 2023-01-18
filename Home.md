@@ -135,7 +135,7 @@
 
   - > Milestones
 
-![](media/image1.png)
+![image](https://user-images.githubusercontent.com/4577727/213127143-65c88e96-0174-49ce-a2b3-fa76d7b988fa.png)
 
   - > Team:
     
@@ -164,7 +164,7 @@ Auftraggebers</span>*
 *<span class="underline">Abnahme der Leistungen der
 Auftragnehmerin</span>*
 
-> ![](media/image1.png)
+![image](https://user-images.githubusercontent.com/4577727/213127290-10acad04-b3f3-44f1-b8e8-5b2ffeaf982c.png)
 > 
 > *<span class="underline">-\> Abnahmeprotokoll via Tickets:</span>*
 
