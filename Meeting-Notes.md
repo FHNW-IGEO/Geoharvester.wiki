@@ -236,6 +236,47 @@ FHNW:
 -06.02.2023 1400 Teams 
 
 
+### Meeting 06.02.2023 1400-1430
+
+*Microsoft Teams meeting*
+siehe Einladung
+
+*Participants :*
+FHNW: 
+- [ ] Pia Bereuther 
+- [ ] Fiona Tiefenbacher 
+- [ ] Friedrich Striewski 
+
+swisstopo:
+- [ ] David Oesch
+- [ ] Pasquale Di Donato
+- [ ] Tanja Humar
+
+*Status*
+
+KOGIS:
+
+- 
+
+FHNW:
+
+-
+
+*Next Steps:*
+
+swisstopo:
+
+- [ ] tbd
+
+FHNW:
+
+- [ ] tbd
+
+
+*Next meeting:*
+
+-06.02.2023 1400 Teams 
+
 ### Meeting XX.XX.2023 1400-1430
 
 *Microsoft Teams meeting*
