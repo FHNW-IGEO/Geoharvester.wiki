@@ -194,6 +194,55 @@ siehe Einladung
 
 *Participants :*
 FHNW: 
+- [X] Pia Bereuther 
+- [X] Fiona Tiefenbacher 
+- [X] Friedrich Striewski 
+
+swisstopo:
+- [X] David Oesch
+- [X] Pasquale Di Donato
+- [ ] Tanja Humar
+
+*Status*
+
+KOGIS:
+
+- https://github.com/FHNW-IVGI/Geoharvester/issues/5 
+
+FHNW:
+
+- 
+
+*Next Steps:*
+
+swisstopo:
+
+- [ ] Structure:JSON für https://github.com/davidoesch/geoservice_harvester_poc/blob/main/data/geoservices_CH.csv 
+- [ ] Debian Server analog zu MeteoSchweiz : Abklären mit infra Sam Friedli swisstopo intern was für eine Grösse. 
+- [ ] Formular für SSH Keys zukommen lassen 
+- [ ] User stories für Suche als Gruppe / nicht Gruppe
+- [ ] Group optimieren in POC
+- [ ] Version Services optimieren in POC
+
+
+FHNW:
+
+- [ ] GoVTechHackathon: am 31.1.2023 wird am swisstopo verschickt
+- [ ] Link Flowdirekt in meeting notes
+
+
+*Next meeting:*
+
+-06.02.2023 1400 Teams 
+
+
+### Meeting XX.XX.2023 1400-1430
+
+*Microsoft Teams meeting*
+siehe Einladung
+
+*Participants :*
+FHNW: 
 - [ ] Pia Bereuther 
 - [ ] Fiona Tiefenbacher 
 - [ ] Friedrich Striewski 
@@ -226,4 +275,4 @@ FHNW:
 
 *Next meeting:*
 
--23.1.2023 1400 Teams 
+-XX.X.2023 1400 Teams 
