@@ -211,7 +211,9 @@ KOGIS:
 
 FHNW:
 
-- 
+Program Flow Geoharvester (in developement)
+
+![Program Flow Geoharvester](figures/program_flow_geoharvester.png)
 
 *Next Steps:*
 
@@ -228,7 +230,7 @@ swisstopo:
 FHNW:
 
 - [ ] GoVTechHackathon: am 31.1.2023 wird am swisstopo verschickt
-- [ ] Link Flowdirekt in meeting notes
+- [x] Link Flowdirekt in meeting notes
 
 
 *Next meeting:*
@@ -260,7 +262,7 @@ KOGIS:
 
 FHNW:
 
--
+- 
 
 *Next Steps:*
 
