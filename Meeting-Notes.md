@@ -245,14 +245,15 @@ siehe Einladung
 
 *Participants :*
 FHNW: 
-- [ ] Pia Bereuther 
-- [ ] Fiona Tiefenbacher 
+- [X] Pia Bereuter 
+- [X] Fiona Tiefenbacher 
 - [ ] Friedrich Striewski 
+- [X] Elia Ferrari
 
 swisstopo:
 - [X] David Oesch
 - [ ] Pasquale Di Donato ( excused)
-- [ ] Tanja Humar
+- [X] Tanja Humar
 
 *Status*
 
@@ -260,20 +261,76 @@ KOGIS:
 
 - Access swisstopo infra: ist in Bearbeitung via https://jira.swisstopo.ch/browse/SGS-74 
   * SSH Key form wird an euch versendet , ETA ausstehend
+- clean up geoharvester done.
 - Gov Tech Hackathon: 
-1. Wer wird präsent sein von FHNW? Bitte noch anmelden: https://www.bk.admin.ch/bk/de/home/digitale-transformation-ikt-lenkung/bundesarchitektur/api-architektur-bund/govtech-hackathon.html
-1.  "In case we don't have a running application for the days of the hackathon, how could the challenge be done? I assume participants could deploy on their local machines!?"
+1. Accepted ( pasquale has reccieved confirmation)
+1. Wer wird präsent sein von FHNW?
+- Fiona ab 23.3 Mittag
+- Pia 23.3 Nachmittag oder Freitag
+- Elia 24.3 Freitag
+- Donnerstag morgen: David 
+ Bitte noch anmelden: https://www.bk.admin.ch/bk/de/home/digitale-transformation-ikt-lenkung/bundesarchitektur/api-architektur-bund/govtech-hackathon.html -> https://mercator.typeform.com/govtech-hack23 
+"In case we don't have a running application for the days of the hackathon, how could the challenge be done? I assume participants could deploy on their local machines!?"
+-> Yes
 
 
 FHNW:
 
-- 
+- DB REDDIS: https://github.com/FHNW-IVGI/Geoharvester/issues/9  als option für DB 
+- Personas: Fragenkatalog und User Journeys erstellt, wireframes erstellt
+- Front end: screenshots siehe wiki
+- Elia: welcome on the Team für 1.5 Monate
+ - NLP / räumliche Daten TF/ IDF getestet 
 
 *Next Steps:*
 
 swisstopo:
 
 - [ ] @Pasquale - Access swisstopo infra: ssh key form
+- [ ] add elia to mailing
+
+FHNW:
+
+- [ ]  GOV Bitte noch anmelden: https://www.bk.admin.ch/bk/de/home/digitale-transformation-ikt-lenkung/bundesarchitektur/api-architektur-bund/govtech-hackathon.html -> https://mercator.typeform.com/govtech-hack23 -> Referenz auf challenge setzen: "Anwendung und Einbindung der API GeoHarvester der Schweiz in den Arbeitsalltag "
+
+
+*Next meeting:*
+
+-20.02.2023 1400 Teams 
+
+### Meeting 20.02.2023 1400-1430
+
+*Microsoft Teams meeting*
+siehe Einladung
+
+*Participants :*
+FHNW: 
+- [ ] Pia Bereuther 
+- [ ] Fiona Tiefenbacher 
+- [ ] Friedrich Striewski 
+- [ ] Elia Ferrari
+
+
+swisstopo:
+- [ ] David Oesch (Ferien)
+- [ ] Pasquale Di Donato
+- [ ] Tanja Humar
+
+*Status*
+
+KOGIS:
+
+- 
+
+FHNW:
+
+-
+
+*Next Steps:*
+
+swisstopo:
+
+- [ ] tbd
 
 FHNW:
 
@@ -282,7 +339,12 @@ FHNW:
 
 *Next meeting:*
 
--06.02.2023 1400 Teams 
+-XX.X.2023 1400 Teams 
+
+
+*Next meeting:*
+
+-XX.XX.2023 1400 Teams 
 
 ### Meeting XX.XX.2023 1400-1430
 
@@ -294,6 +356,7 @@ FHNW:
 - [ ] Pia Bereuther 
 - [ ] Fiona Tiefenbacher 
 - [ ] Friedrich Striewski 
+- [ ] Elia Ferrari
 
 swisstopo:
 - [ ] David Oesch
