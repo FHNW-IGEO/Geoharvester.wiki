@@ -250,15 +250,20 @@ FHNW:
 - [ ] Friedrich Striewski 
 
 swisstopo:
-- [ ] David Oesch
-- [ ] Pasquale Di Donato
+- [X] David Oesch
+- [ ] Pasquale Di Donato ( excused)
 - [ ] Tanja Humar
 
 *Status*
 
 KOGIS:
 
-- 
+- Access swisstopo infra: ist in Bearbeitung via https://jira.swisstopo.ch/browse/SGS-74 
+  * SSH Key form wird an euch versendet , ETA ausstehend
+- Gov Tech Hackathon: 
+1. Wer wird präsent sein von FHNW? Bitte noch anmelden: https://www.bk.admin.ch/bk/de/home/digitale-transformation-ikt-lenkung/bundesarchitektur/api-architektur-bund/govtech-hackathon.html
+1.  "In case we don't have a running application for the days of the hackathon, how could the challenge be done? I assume participants could deploy on their local machines!?"
+
 
 FHNW:
 
@@ -268,7 +273,7 @@ FHNW:
 
 swisstopo:
 
-- [ ] tbd
+- [ ] @Pasquale - Access swisstopo infra: ssh key form
 
 FHNW:
 
