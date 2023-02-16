@@ -3,7 +3,7 @@ While Docker can be managed by Docker Desktop in Windows, Ubuntu or VSCode might
 
 ## Docker
 ### Run from location of docker files (/server in our case)
-- `docker compose up --build` - (Re)build your container and start it. Don`t use the old `docker-compose` (with hyphen). `CTRL + C` to stop process.
+- `docker compose up --build` - (Re)build your container and start it. Don't use the old `docker-compose` (with hyphen). `CTRL + C` to stop process.
 - `docker compose down` - Stops the container. Usually exciting the process is good enough.
 
 
