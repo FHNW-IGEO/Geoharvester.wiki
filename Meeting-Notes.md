@@ -291,7 +291,7 @@ swisstopo:
 
 FHNW:
 
-- [ ]  GOV Bitte noch anmelden: https://www.bk.admin.ch/bk/de/home/digitale-transformation-ikt-lenkung/bundesarchitektur/api-architektur-bund/govtech-hackathon.html -> https://mercator.typeform.com/govtech-hack23 -> Referenz auf challenge setzen: "Anwendung und Einbindung der API GeoHarvester der Schweiz in den Arbeitsalltag "
+- [x]  GOV Bitte noch anmelden: https://www.bk.admin.ch/bk/de/home/digitale-transformation-ikt-lenkung/bundesarchitektur/api-architektur-bund/govtech-hackathon.html -> https://mercator.typeform.com/govtech-hack23 -> Referenz auf challenge setzen: "Anwendung und Einbindung der API GeoHarvester der Schweiz in den Arbeitsalltag "
 
 
 *Next meeting:*
@@ -326,10 +326,14 @@ KOGIS:
 
 FHNW:
 
-- switch to docker
-- using reddis
-- NLP to derive themes and keywords from Abstract
-- Migrate Dave's code
+- added database Reddis and successfully installed environment necessary (WSL/Docker) - switch to Docker
+- Reddis has geographical features and is much faster
+- geographical integration more as an overview instead of selection
+- 27.02 meeting FHNW for further course of action
+- NLP to derive themes and keywords from Abstract: TFIDF algorithm, keywords extraction with rake, spacy as NLP model, topic modeling LSA/I difficult; used various tools for comparison --> discuss internally to chose which tools to use further
+- how to get with one query the same dataset in another canton - ranking of similarity
+- frontend element mapping to backend elements, to visually show the connection
+- integrate Dave's code into the main repo
 
 *Next Steps:*
 
@@ -339,19 +343,56 @@ swisstopo:
 
 FHNW:
 
-- [x] Prepare slides for status report (28.02.2022)
+- [ ] Prepare slides for status report (28.02.2022)
+- [ ] answer GovTech Hackathon email
 
+
+*Next meeting:*
+
+-06.03.2023 1400 Teams 
+
+### Meeting 06.03.2023 1400-1430
+
+*Microsoft Teams meeting*
+siehe Einladung
+
+*Participants :*
+FHNW: 
+- [ ] Pia Bereuther 
+- [ ] Fiona Tiefenbacher 
+- [ ] Friedrich Striewski 
+- [ ] Elia Ferrari
+
+swisstopo:
+- [ ] David Oesch
+- [ ] Pasquale Di Donato
+- [ ] Tanja Humar
+
+*Status*
+
+KOGIS:
+
+- 
+
+FHNW:
+
+-
+
+*Next Steps:*
+
+swisstopo:
+
+- [ ] tbd
+
+FHNW:
+
+- [ ] tbd
 
 *Next meeting:*
 
 -XX.X.2023 1400 Teams 
 
-
-*Next meeting:*
-
--XX.XX.2023 1400 Teams 
-
-### Meeting XX.XX.2023 1400-1430
+### Meeting xx.xx.2023 1400-1430
 
 *Microsoft Teams meeting*
 siehe Einladung
