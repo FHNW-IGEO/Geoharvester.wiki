@@ -313,14 +313,16 @@ FHNW:
 
 swisstopo:
 - [ ] David Oesch (Ferien)
-- [ ] Pasquale Di Donato
+- [x] Pasquale Di Donato
 - [ ] Tanja Humar
 
 *Status*
 
 KOGIS:
 
-- 
+- AWS IAM and SSH keys sent to IT. Pending on their side. We'll send a request for an ETA.
+- GOV Hackathon: not yet accepted. They still have question (email sent to Pia)
+- Status report to be presented on 03.03.2023. We need some slides
 
 FHNW:
 
@@ -330,11 +332,11 @@ FHNW:
 
 swisstopo:
 
-- [ ] tbd
+- [ ] Get an ETA from IT
 
 FHNW:
 
-- [ ] tbd
+- [ ] Prepare slides for status report
 
 
 *Next meeting:*
