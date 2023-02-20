@@ -305,10 +305,10 @@ siehe Einladung
 
 *Participants :*
 FHNW: 
-- [ ] Pia Bereuther 
-- [ ] Fiona Tiefenbacher 
-- [ ] Friedrich Striewski 
-- [ ] Elia Ferrari
+- [?] Pia Bereuther 
+- [x] Fiona Tiefenbacher 
+- [x] Friedrich Striewski 
+- [x] Elia Ferrari
 
 
 swisstopo:
@@ -326,7 +326,10 @@ KOGIS:
 
 FHNW:
 
--
+- switch to docker
+- using reddis
+- NLP to derive themes and keywords from Abstract
+- Migrate Dave's code
 
 *Next Steps:*
 
@@ -336,7 +339,7 @@ swisstopo:
 
 FHNW:
 
-- [ ] Prepare slides for status report
+- [x] Prepare slides for status report (28.02.2022)
 
 
 *Next meeting:*
