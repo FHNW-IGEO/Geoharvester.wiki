@@ -286,7 +286,7 @@ FHNW:
 
 swisstopo:
 
-- [ ] @Pasquale - Access swisstopo infra: ssh key form
+- [x] @Pasquale - Access swisstopo infra: ssh key form
 - [ ] add elia to mailing
 
 FHNW:
@@ -305,7 +305,7 @@ siehe Einladung
 
 *Participants :*
 FHNW: 
-- [?] Pia Bereuther 
+- [ ] Pia Bereuther 
 - [x] Fiona Tiefenbacher 
 - [x] Friedrich Striewski 
 - [x] Elia Ferrari
@@ -339,11 +339,11 @@ FHNW:
 
 swisstopo:
 
-- [ ] Get an ETA from IT
+- [x] Get an ETA from IT --> Next sprint ending 07.03.2023
 
 FHNW:
 
-- [ ] Prepare slides for status report (28.02.2022)
+- [ ] Prepare slides for status report (28.02.2023)
 - [ ] answer GovTech Hackathon email
 
 
