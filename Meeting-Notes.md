@@ -364,7 +364,7 @@ FHNW:
 - [x] Elia Ferrari
 
 swisstopo:
-- [ ] David Oesch
+- [x] David Oesch
 - [x] Pasquale Di Donato
 - [ ] Tanja Humar
 
