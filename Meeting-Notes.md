@@ -382,7 +382,7 @@ FHNW:
 - modified backend for GeoHack, so that the participants have easier access --> no docker, no redis just pandas dataframe, only WFS are loaded otherwise response to slow (~3s)
 - Redis limited output datasets are 10, will be increased
 - Tokenization does not work properly, especially search query with more than one word, is going to be analized and adjusted if possible
-- further frontend development is on a pause, and so is fiona
+- further frontend development is on a pause, and so is fiona (ca. for the next 3 weeks)
 
 *Next Steps:*
 
