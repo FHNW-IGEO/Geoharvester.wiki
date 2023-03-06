@@ -351,7 +351,7 @@ FHNW:
 
 -06.03.2023 1400 Teams 
 
-### Meeting 06.03.2023 1400-1430
+### Meeting 06.03.2023 14:15-14:45
 
 *Microsoft Teams meeting*
 siehe Einladung
@@ -395,7 +395,7 @@ FHNW:
 
 -20.03.2023 1400 Teams 
 
-### Meeting 20.03.2023 1400-1430
+### Meeting 20.03.2023 14:00-14:30
 
 *Microsoft Teams meeting*
 siehe Einladung
