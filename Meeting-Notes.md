@@ -393,9 +393,9 @@ FHNW:
 
 *Next meeting:*
 
--XX.X.2023 1400 Teams 
+-20.03.2023 1400 Teams 
 
-### Meeting xx.xx.2023 1400-1430
+### Meeting 20.03.2023 1400-1430
 
 *Microsoft Teams meeting*
 siehe Einladung
