@@ -343,8 +343,8 @@ swisstopo:
 
 FHNW:
 
-- [ ] Prepare slides for status report (28.02.2023)
-- [ ] answer GovTech Hackathon email
+- [x] Prepare slides for status report (28.02.2023)
+- [x] answer GovTech Hackathon email
 
 
 *Next meeting:*
@@ -365,14 +365,16 @@ FHNW:
 
 swisstopo:
 - [ ] David Oesch
-- [ ] Pasquale Di Donato
+- [x] Pasquale Di Donato
 - [ ] Tanja Humar
 
 *Status*
 
 KOGIS:
 
-- 
+- Infra access should be available tomorrow 07.03.2023
+- Fix abstract and keywords concatenation in scraper
+-  
 
 FHNW:
 
@@ -382,7 +384,8 @@ FHNW:
 
 swisstopo:
 
-- [ ] tbd
+- [ ] To be fixed: missing layers (https://github.com/davidoesch/geoservice_harvester_poc/issues/31). Dave available or FHNW?
+- [ ] Provide info to access the infra
 
 FHNW:
 
