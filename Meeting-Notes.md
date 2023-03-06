@@ -305,7 +305,7 @@ siehe Einladung
 
 *Participants :*
 FHNW: 
-- [ ] Pia Bereuther 
+- [ ] Pia Bereuter 
 - [x] Fiona Tiefenbacher 
 - [x] Friedrich Striewski 
 - [x] Elia Ferrari
@@ -358,10 +358,10 @@ siehe Einladung
 
 *Participants :*
 FHNW: 
-- [ ] Pia Bereuther 
-- [ ] Fiona Tiefenbacher 
+- [ ] Pia Bereuter 
+- [x] Fiona Tiefenbacher 
 - [ ] Friedrich Striewski 
-- [ ] Elia Ferrari
+- [x] Elia Ferrari
 
 swisstopo:
 - [ ] David Oesch
@@ -378,7 +378,11 @@ KOGIS:
 
 FHNW:
 
--
+- 2 Challenges for the GeoHack (https://github.com/FHNW-IVGI/Geohack-Geoharvester)
+- modified backend for GeoHack, so that the participants have easier access --> no docker, no redis just pandas dataframe, only WFS are loaded otherwise response to slow (~3s)
+- Redis limited output datasets are 10, will be increased
+- Tokenization does not work properly, especially search query with more than one word, is going to be analized and adjusted if possible
+- further frontend development is on a pause, and so is fiona
 
 *Next Steps:*
 
@@ -402,7 +406,7 @@ siehe Einladung
 
 *Participants :*
 FHNW: 
-- [ ] Pia Bereuther 
+- [ ] Pia Bereuter 
 - [ ] Fiona Tiefenbacher 
 - [ ] Friedrich Striewski 
 - [ ] Elia Ferrari
