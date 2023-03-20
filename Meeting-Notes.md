@@ -388,8 +388,8 @@ FHNW:
 
 swisstopo:
 
-- [ ] To be fixed: missing layers (https://github.com/davidoesch/geoservice_harvester_poc/issues/31). Dave available or FHNW?
-- [ ] Provide info to access the infra
+- [x] To be fixed: missing layers (https://github.com/davidoesch/geoservice_harvester_poc/issues/31). Dave available or FHNW?
+- [x] Provide info to access the infra
 
 FHNW:
 
@@ -412,7 +412,7 @@ FHNW:
 - [ ] Elia Ferrari
 
 swisstopo:
-- [ ] David Oesch
+- [x] David Oesch
 - [ ] Pasquale Di Donato
 - [ ] Tanja Humar
 
@@ -420,7 +420,8 @@ swisstopo:
 
 KOGIS:
 
-- 
+- Infra is available. Details sent to Friedrich 
+- Some nice improvements to the GeoHarvester (open in QGIS and ArcGIS Pro)
 
 FHNW:
 
