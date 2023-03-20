@@ -421,7 +421,15 @@ swisstopo:
 KOGIS:
 
 - Infra is available. Details sent to Friedrich 
-- Some nice improvements to the GeoHarvester (open in QGIS and ArcGIS Pro)
+- Some nice improvements to the GeoHarvester  
+   - open in QGIS and ArcGIS Pro
+   - fixed Tree 
+   - added google index API https://github.com/davidoesch/geoservice_harvester_poc/commit/2b5110f33629326b9011f966bae3defbf8a572e4
+   - added zoomlevel calculation https://github.com/davidoesch/geoservice_harvester_poc/commit/5737b0bd112fb145858227cbb8cf7258267e3cc9
+   - speed up search with using PapaParseJS https://github.com/davidoesch/geoservice_harvester_poc/commit/4f8e0a6302fe48e1ae59614eeb5a651ce6fb28d0
+   - added google search console (personal credentials of @davidoesch) https://github.com/davidoesch/geoservice_harvester_poc/commit/e856fa2d9a13b5bf6065e305e0ccb788120ac7e8 with client secret https://github.com/davidoesch/geoservice_harvester_poc/commit/91353f05f028a491b56578c3f278976d8ed4df80
+   - added shortened  map.geo.admin.ch URLS, due to the time for generation,  the GA runtime exceeds 360min therefore uncommented https://github.com/davidoesch/geoservice_harvester_poc/commit/6d1f8055ed02935bbd3d95ea7b0485e73e54fa7d needs to be added when it is run ona propoer infra. CSV will be way smaller
+   - nice Search interface and loading wheel https://github.com/davidoesch/geoservice_harvester_poc/commit/b08625cbfe70a90f126a1f1edefe84be25a85493
 
 FHNW:
 
