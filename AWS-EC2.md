@@ -42,7 +42,7 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.htm
 ### 3. Set up instance
 Instance is like a fresh ubuntu machine, so all required dependencies need to be installed.
 
-#### Git:
+#### Git
 - Generate ssh key on the instance then add it to your Github account
 - See e.g. https://jdblischak.github.io/2014-09-18-chicago/novice/git/05-sshkeys.html
 - Clone the repo to the instance.
