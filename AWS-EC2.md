@@ -1,6 +1,6 @@
 # AWS EC2
 
-## From scratch
+## A. Set up instance from scratch
 A rough howto that decribes the necessary steps to set up an EC2 instance and deploy Geoharvester to it. For connecting to a running instance (e.g. to update the code, see below)
 
 ### 1. Get an instance up and running:
@@ -63,9 +63,28 @@ Instance is like a fresh ubuntu machine, so all required dependencies need to be
 - Add (new) config to `/etc/nginx/sites-enabled/` on instance
 - Adjust the server name, it should be the public IP you get from AWS console
 - Restart nxing to apply changes: `sudo service nginx restart`
+- You can view the logs with `cat /var/log/nginx/error.log`
 
 #### Frontend:
 We are not running the frontend as process (like you do during development) but instead serve static files with NGINX. Unfortunately we cannot use the build folder (see above) directly but have to copy the files to another location. **For frontend (code) updates** make sure to build the files and copy them to this new location, otherwise your update will not be reflected on the server.
 - Create a new folder on the instance: `mkdir /var/www/html/react/`
 - Copy files: `sudo cp -r /home/ubuntu/Geoharvester/client/build/* /var/www/html/react/`
 - Set permissions: `chown -R www-data:www-data /var/www/html/react`
+
+---
+
+## B. Update code on an existing instance
+Requirements: SSH access to the instance, have your (private) ssh key ready.
+For more info see the details above.
+
+### Connect:
+- From a terminal: `~ ssh -i "swisstopo_key" ubuntu@ec2-<ip with "-" instead ".">.eu-central-1.compute.amazonaws.com`
+
+### Add ssh key to your github repo
+- Find the ssh key of the EC2 instance in the home directory, .ssh folder (`ls -la`)
+- Add it to your github account (See last step here: https://jdblischak.github.io/2014-09-18-chicago/novice/git/05-sshkeys.html - do not create a new key, if there is one already)
+
+### Update code
+- Pull code changes
+- Restart docker
+- Build & copy frontend folder as described above. Do not run the frontend as process (npm start), as static files are served
