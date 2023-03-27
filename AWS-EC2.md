@@ -18,6 +18,10 @@ Requirements: Access to the AWS console, IAM Account . This needs to be provisio
 - Start the instance and wait a moment until it is flagged as "running".
 
 #### Further changes:
+Set these security rules in the settings of your instance. Add more SSH IPs if your coworkers need access as well. Allow all IPs is discouraged for security concerns. Port 3000 is not really required, 8000 is needed for the backend.
+
+
+
 
 
 
