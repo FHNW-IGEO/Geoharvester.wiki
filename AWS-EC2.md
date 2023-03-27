@@ -22,6 +22,10 @@ Set these security rules in the settings of your instance. Add more SSH IPs if y
 
 ![AWS_Security](https://user-images.githubusercontent.com/36440175/227956190-487f4aa3-3d0d-447b-bf5a-7b7a2dbea5ee.png)
 
+#### Optional: Add your coworkers:
+- Follow this guide: https://repost.aws/knowledge-center/new-user-accounts-linux-instance
+- To get their public key (if it is in AWS already): Use AWS CLI and "describe key pairs" outlined here: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/describe-keys.html#retrieving-the-public-key
+
 #### Optional: Add a swapfile
 If you encounter performance issues, a swapfile might help to take load of RAM:
 https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04
