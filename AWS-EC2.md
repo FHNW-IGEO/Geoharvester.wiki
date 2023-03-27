@@ -3,13 +3,13 @@
 ## From scratch
 A rough howto that decribes the necessary steps to set up an EC2 instance and deploy Geoharvester to it. For connecting to a running instance (e.g. to update the code, see below)
 
-### Get an instance up and running:
+### 1. Get an instance up and running:
 Requirements: Access to the AWS console, IAM Account . This needs to be provisioned by Swisstopo.
 
 #### Configuration:
 - After login search for EC2 in the AWS Console.
 - Choose "start instance" 
-- Assign Servername, choose Linux based OS (either AWS Linux or Ubuntu)
+- Assign servername, choose Linux based OS (either AWS Linux or Ubuntu)
 - Pick free tier machine
 - Pick your SSH key pair from the list (this is the same key that you should have locally on your PC, assigned by Swisstopo).
 - Security group as is for now (can edit later)
@@ -17,20 +17,29 @@ Requirements: Access to the AWS console, IAM Account . This needs to be provisio
 - Anything else, leave as default.
 - Start the instance and wait a moment until it is flagged as "running".
 
-#### Further changes:
+#### Security rules:
 Set these security rules in the settings of your instance. Add more SSH IPs if your coworkers need access as well. Allow all IPs is discouraged for security concerns. Port 3000 is not really required, 8000 is needed for the backend.
 
+![AWS_Security](https://user-images.githubusercontent.com/36440175/227956190-487f4aa3-3d0d-447b-bf5a-7b7a2dbea5ee.png)
 
+#### Optional: Add a swapfile
+If you encounter performance issues, a swapfile might help to take load of RAM:
+https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04
 
+#### Optional: Assign Elastic IP:
+Note that this will change the IP of your instance (for SSH access)
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html#using-instance-addressing-eips-allocating
 
+---
 
-
-### Connect to instance via SSH
+### 2. Connect to instance via SSH
 - From a terminal: `~ ssh -i "swisstopo_key" ubuntu@ec2-<ip with "-" instead ".">.eu-central-1.compute.amazonaws.com`
 - Swisstopo key is the one you created on your machine and have send to Swisstopo (private key, not .pub)
 - If you connect from a folder diffrent from where the key is located, add the correct path.
 
-### Setup instance
+---
+
+### 3. Set up instance
 Instance is like a fresh ubuntu machine, so all required dependencies need to be installed.
 
 #### Git:
