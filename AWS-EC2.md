@@ -22,7 +22,7 @@ Set these security rules in the settings of your instance. Add more SSH IPs if y
 
 ![AWS_Security](https://user-images.githubusercontent.com/36440175/227956190-487f4aa3-3d0d-447b-bf5a-7b7a2dbea5ee.png)
 
-#### Optional: Add your coworkers:
+#### Optional: Add your co-workers:
 - Follow this guide: https://repost.aws/knowledge-center/new-user-accounts-linux-instance
 - To get their public key (if it is in AWS already): Use AWS CLI and "describe key pairs" outlined here: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/describe-keys.html#retrieving-the-public-key
 - Ask for their public ip (https://ip4.me/) and add it to the security settings (SSH)
@@ -67,6 +67,7 @@ Instance is like a fresh ubuntu machine, so all required dependencies need to be
 - If you get a permission denied error when trying to start docker, follow this [guide](https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket):   
 - Exit the connection and reconnect to apply changes
 - Start docker as described in readme to get the backend up and running
+- To add your co-workers: https://www.configserverfirewall.com/ubuntu-linux/add-user-to-docker-group-ubuntu/
 
 #### Nginx
 - Install with `sudo apt install nginx`
@@ -87,8 +88,10 @@ We are not running the frontend as process (like you do during development) but 
 Requirements: SSH access to the instance, have your (private) ssh key ready.
 For more info see the details above.
 
+### Locations on EC2:
 - Frontend folder: **/var/www/html/react**
 - Backend folder: **/var/www/Geoharvester**
+- Nginx config: **/etc/nginx/sites-enabled/Geoharvester_nginx** (A copy of the conf is found  in the project folder)
 
 ### Connect
 - From a terminal: `~ ssh -i "swisstopo_key" ubuntu@ec2-<ip with "-" instead ".">.eu-central-1.compute.amazonaws.com`
