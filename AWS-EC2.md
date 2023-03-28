@@ -26,7 +26,11 @@ Set these security rules in the settings of your instance. Add more SSH IPs if y
 - Follow this guide: https://repost.aws/knowledge-center/new-user-accounts-linux-instance
 - To get their public key (if it is in AWS already): Use AWS CLI and "describe key pairs" outlined here: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/describe-keys.html#retrieving-the-public-key
 - Ask for their public ip (https://ip4.me/) and add it to the security settings (SSH)
-- Share necessary folders [across accounts](https://askubuntu.com/questions/1054761/how-to-create-a-directory-which-can-be-accessible-to-all-user-and-will-be-locat)
+- On the instance, copy your .ssh folder to /root: `sudo cp -r .ssh /root/.ssh`
+- Add your coworkers public keys into /root/.ssh/authorized_keys
+- Create a folder in /var, e.g. `mkdir /var/www` 
+- Change ownership so that all users can read & write: `sudo chmod -R 777 /var/www`. Use this folder to clone the repo (/var/www/Geoharvester and /var/www/html/react for the frontend)
+
 
 #### Optional: Add a swapfile
 If you encounter performance issues, a swapfile might help to take load of RAM:
@@ -46,7 +50,7 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.htm
 ---
 
 ### 3. Set up instance
-Instance is like a fresh ubuntu machine, so all required dependencies need to be installed.
+Instance is like a fresh ubuntu machine, so all required dependencies need to be installed. For single access, you can use your home directory. If coworkers need access to the application, follow the "Add your coworkers" paragraph first (see above). 
 
 #### Git
 - Generate ssh key on the instance then add it to your Github account
