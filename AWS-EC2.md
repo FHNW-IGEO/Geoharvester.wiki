@@ -25,6 +25,8 @@ Set these security rules in the settings of your instance. Add more SSH IPs if y
 #### Optional: Add your coworkers:
 - Follow this guide: https://repost.aws/knowledge-center/new-user-accounts-linux-instance
 - To get their public key (if it is in AWS already): Use AWS CLI and "describe key pairs" outlined here: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/describe-keys.html#retrieving-the-public-key
+- Ask for their public ip (https://ip4.me/) and add it to the security settings (SSH)
+- Share necessary folders [across accounts](https://askubuntu.com/questions/1054761/how-to-create-a-directory-which-can-be-accessible-to-all-user-and-will-be-locat)
 
 #### Optional: Add a swapfile
 If you encounter performance issues, a swapfile might help to take load of RAM:
@@ -58,7 +60,7 @@ Instance is like a fresh ubuntu machine, so all required dependencies need to be
 
 #### Docker
 - See e.g. https://docs.docker.com/engine/install/ubuntu/ for installation
-- If you get a permission denied error when trying to start docker, follow this guide: https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket  
+- If you get a permission denied error when trying to start docker, follow this [guide](https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket):   
 - Exit the connection and reconnect to apply changes
 - Start docker as described in readme to get the backend up and running
 
