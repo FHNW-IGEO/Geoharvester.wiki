@@ -78,7 +78,7 @@ Instance is like a fresh ubuntu machine, so all required dependencies need to be
 #### Frontend
 We are not running the frontend as process (like you do during development) but instead serve static files with NGINX. Unfortunately we cannot use the build folder (see above) directly but have to copy the files to another location. **For frontend (code) updates** make sure to build the files and copy them to this new location, otherwise your update will not be reflected on the server.
 - Create a new folder on the instance: `mkdir /var/www/html/react/`
-- Copy files: `sudo cp -r /home/ubuntu/Geoharvester/client/build/* /var/www/html/react/`
+- Copy files: `sudo cp -r /var/www/Geoharvester/client/build/* /var/www/html/react/`
 - Set permissions: `chown -R www-data:www-data /var/www/html/react`
 
 ---
@@ -86,6 +86,9 @@ We are not running the frontend as process (like you do during development) but 
 ## B. Update code on an existing instance
 Requirements: SSH access to the instance, have your (private) ssh key ready.
 For more info see the details above.
+
+- Frontend folder: **/var/www/html/react**
+- Backend folder: **/var/www/Geoharvester**
 
 ### Connect
 - From a terminal: `~ ssh -i "swisstopo_key" ubuntu@ec2-<ip with "-" instead ".">.eu-central-1.compute.amazonaws.com`
