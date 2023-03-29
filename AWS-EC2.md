@@ -102,5 +102,5 @@ For more info see the details above.
 
 ### Update code
 - Pull code changes
-- Restart docker
-- Build & copy frontend (`npm run build` and `sudo cp -r /var/www/Geoharvester/client/build/* /var/www/html/react/` . Do not run the frontend as process (npm start), as static files are served with NGINX.
+- Backend: Restart docker (`docker compose up --build` from server folder)
+- Frontend: Build & copy frontend (`npm run build` and `sudo cp -r /var/www/Geoharvester/client/build/* /var/www/html/react/`. Do not run the frontend as process (npm start), as static files are served with NGINX.
