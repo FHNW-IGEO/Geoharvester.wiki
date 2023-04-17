@@ -497,4 +497,4 @@ FHNW:
 
 *Next meeting:*
 
--17.04.2023 1400 Teams 
+-02.05.2023 09:30 Teams 
