@@ -489,7 +489,7 @@ FHNW:
 - [ ] Provide a unique _getData_ endpoint. The endpoint returns all data (excepted "UPDATE", Which is overall empty). Need to support pagination. This endpoint should also support filtering on service provider and/or service type
 - [ ] Provide an endpoint _getData/{datasetID}_. The endpoint provides details on one specific dataset. It could be used also by the GUI (see mockups)
 - [ ] Is it possible to "overwrite" the fields labels? E.g. "Provider" instead of "OWNER"
-- [ ] Check/Improve search
+- [ ] Check/Improve search --> See https://davidoesch.github.io/geoservice_harvester_poc/ 
 
 
 *Next meeting:*
