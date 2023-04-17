@@ -457,10 +457,10 @@ siehe Einladung
 
 *Participants :*
 FHNW: 
-- [ ] Pia Bereuter 
+- [x] Pia Bereuter 
 - [ ] Fiona Tiefenbacher 
 - [ ] Friedrich Striewski 
-- [ ] Elia Ferrari
+- [x] Elia Ferrari
 
 swisstopo:
 - [ ] David Oesch
