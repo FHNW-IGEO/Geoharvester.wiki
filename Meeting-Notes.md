@@ -482,9 +482,12 @@ FHNW:
 swisstopo:
 
 - [ ] DNS?
+- [ ] Spec API
+- [ ] Spec GUI
 
 FHNW:
 
+- [ ] HTTPS ?
 - [ ] Use geoservices_CH.CSV as data source (if not already the case)
 - [ ] Provide a unique _getData_ endpoint. The endpoint returns all data (excepted "UPDATE", Which is overall empty). Need to support pagination. This endpoint should also support filtering on service provider and/or service type
 - [ ] Provide an endpoint _{datasetID}_. The endpoint provides details on one specific dataset. It could be used also by the GUI (see mockups)
