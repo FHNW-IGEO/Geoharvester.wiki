@@ -448,4 +448,49 @@ FHNW:
 
 *Next meeting:*
 
--XX.X.2023 1400 Teams 
+-17.04.2023 1400 Teams 
+
+### Meeting 17.04.2023 14:00-14:30
+
+*Microsoft Teams meeting*
+siehe Einladung
+
+*Participants :*
+FHNW: 
+- [ ] Pia Bereuter 
+- [ ] Fiona Tiefenbacher 
+- [ ] Friedrich Striewski 
+- [ ] Elia Ferrari
+
+swisstopo:
+- [ ] David Oesch
+- [x] Pasquale Di Donato
+- [ ] Tanja Humar
+
+*Status*
+
+KOGIS:
+
+- 
+
+FHNW:
+
+-
+
+*Next Steps:*
+
+swisstopo:
+
+- [ ] DNS?
+
+FHNW:
+
+- [ ] Use geoservices_CH.CSV as data source (if not already the case)
+- [ ] Provide a unique _getData_ endpoint. The endpoint returns all data. Need to support pagination. This endpoint should also support filtering on service provider and/or service type
+- [ ] Provide an endpoint _getData/{datasetID}_. The endpoint provides details on one specific dataset. It could be used also by the GUI (see mockups)
+- [ ] Is it possible to "overwrite" the fields labels? E.g. "Provider" instead of "OWNER"
+
+
+*Next meeting:*
+
+-17.04.2023 1400 Teams 
