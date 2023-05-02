@@ -90,7 +90,7 @@ For more info see the details above.
 
 ### Locations on EC2:
 - Frontend folder: **/var/www/html/react**
-- Backend folder: **/var/www/Geoharvester**
+- Project / Backend folder: **/var/www/Geoharvester**
 - Nginx config: **/etc/nginx/sites-enabled/Geoharvester_nginx** (A copy of the conf is found  in the project folder)
 
 ### Connect
@@ -101,6 +101,7 @@ For more info see the details above.
 - Add it to your github account (See last step here: https://jdblischak.github.io/2014-09-18-chicago/novice/git/05-sshkeys.html - do not create a new key, if there is one already)
 
 ### Update code
-- Pull code changes
+- Go to project / backend folder: **/var/www/Geoharvester**
+- Pull code changes (git pull origin main)
 - Backend: Restart docker (`docker compose up --build` from server folder)
 - Frontend: Build & copy frontend (`npm run build` and `sudo cp -r /var/www/Geoharvester/client/build/* /var/www/html/react/`. Do not run the frontend as process (npm start), as static files are served with NGINX.
