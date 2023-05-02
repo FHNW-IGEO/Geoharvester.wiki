@@ -94,7 +94,7 @@ For more info see the details above.
 - Nginx config: **/etc/nginx/sites-enabled/Geoharvester_nginx** (A copy of the conf is found  in the project folder)
 
 ### Connect
-- From a terminal: `~ ssh -i "swisstopo_key" ubuntu@ec2-<ip with "-" instead ".">.eu-central-1.compute.amazonaws.com`
+- From a terminal: `~ ssh -i "swisstopo_key" ubuntu@ec2-<ip with "-" instead ".">.eu-central-1.compute.amazonaws.com` (use your key name instead of "swisstopo_key")
 
 ### Add ssh key to your github repo
 - Find the ssh key of the EC2 instance in the home directory, .ssh folder (`ls -la`)
