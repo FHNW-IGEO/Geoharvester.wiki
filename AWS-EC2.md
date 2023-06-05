@@ -67,6 +67,10 @@ Instance is like a fresh ubuntu machine, so all required dependencies need to be
 - If you get a permission denied error when trying to start docker, follow this [guide](https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket):   
 - Exit the connection and reconnect to apply changes
 - Start docker as described in readme to get the backend up and running
+- **IMPORTANT:** As listed in the .gitignore file you need to manually add two files that contain passwords for the database and must not be checked into git. Put both into the server/app/redis folder and make sure that the password matches:
+`1) redis.conf file with requirepass= set to a password`
+`2) redis.env file with REDIS_HOST_PASSWORD= set to the same password.`
+
 - To add your co-workers: https://www.configserverfirewall.com/ubuntu-linux/add-user-to-docker-group-ubuntu/
 
 #### Nginx
