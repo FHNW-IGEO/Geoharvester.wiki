@@ -72,23 +72,22 @@
 
 Scripts are saved in `client\src\components`.
 
-![](figures/script_matching.PNG)
-
+![script_matching](https://github.com/FHNW-IVGI/Geoharvester/assets/93774586/f0805e81-f0c4-4ab6-a010-d51a6e2336e5)
 
 # GUI <-> Element Matching
 
 ## MenuBar
 
-![](figures/menubar_matching.PNG)
+![menubar_matching](https://github.com/FHNW-IVGI/Geoharvester/assets/93774586/546ba26c-2d8c-4687-89fc-29aae3860b1a)
 
 ## ServiceTable
 
-![](figures/servicetable_matching.PNG)
+![servicetable_matching](https://github.com/FHNW-IVGI/Geoharvester/assets/93774586/c2ca4fb9-b2f1-4766-a938-3f414ac9c750)
 
 ## ServiceRow
 
-![](figures/servicerow_matching.PNG)
+![servicerow_matching](https://github.com/FHNW-IVGI/Geoharvester/assets/93774586/df860cf0-15f6-46b6-8b28-f2cfd4dd94c6)
 
 ## SubRow
 
-![](figures/subrow_matching.PNG)
+![subrow_matching](https://github.com/FHNW-IVGI/Geoharvester/assets/93774586/870bc5ae-7f2f-4dae-aa54-6bddf49bf142)
