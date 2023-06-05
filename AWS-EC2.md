@@ -66,7 +66,7 @@ Instance is like a fresh ubuntu machine, so all required dependencies need to be
 - See e.g. https://docs.docker.com/engine/install/ubuntu/ for installation
 - If you get a permission denied error when trying to start docker, follow this [guide](https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket):   
 - Exit the connection and reconnect to apply changes
-- Start docker as described in readme to get the backend up and running
+- Start docker as described in the Readme.md file to get the backend up and running
 - **IMPORTANT:** As listed in the .gitignore file you need to manually add two files that contain passwords for the database and must not be checked into git. Put both into the server/app/redis folder and make sure that the password matches:
 `1) redis.conf file with requirepass= set to a password`
 `2) redis.env file with REDIS_HOST_PASSWORD= set to the same password.`
@@ -107,5 +107,5 @@ For more info see the details above.
 ### Update code
 - Go to project / backend folder: **/var/www/Geoharvester**
 - Pull code changes (git pull origin main)
-- Backend: Restart docker (`docker compose up --build` from server folder)
+- Backend: Restart docker (`docker compose --env-file ./app/redis/redis.env  up --build` from server folder)
 - Frontend: Build & copy frontend (`npm run build` and `sudo cp -r /var/www/Geoharvester/client/build/* /var/www/html/react/`. Do not run the frontend as process (npm start), as static files are served with NGINX.
