@@ -6,7 +6,7 @@
 
 ## Personas
 
-### Bulk-User
+<!-- Bulk-User -->
 
 ![](figures/persona_bulkuser.PNG)
 
@@ -17,7 +17,7 @@
 ---
 
 
-### Entwicklerin
+<!-- Entwicklerin -->
 
 ![](figures/persona_entwicklerin.PNG)
 
@@ -28,7 +28,7 @@
 ---
 
 
-### Datenbereitsteller
+<!-- Datenbereitsteller -->
 
 ![](figures/persona_datenbereitsteller.PNG)
 
@@ -39,7 +39,7 @@
 ---
 
 
-### Gelegenheitsnutzerin
+<!-- Gelegenheitsnutzerin -->
 
 ![](figures/persona_gelegenheitsnutzerin.PNG)
 
@@ -49,7 +49,7 @@
 
 ---
 
-### Laie
+<!-- Laie -->
 
 ![](figures/persona_laie.png)
 
