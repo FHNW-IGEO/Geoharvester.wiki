@@ -286,7 +286,7 @@ FHNW:
 
 swisstopo:
 
-- [ ] @Pasquale - Access swisstopo infra: ssh key form
+- [x] @Pasquale - Access swisstopo infra: ssh key form
 - [ ] add elia to mailing
 
 FHNW:
@@ -305,7 +305,7 @@ siehe Einladung
 
 *Participants :*
 FHNW: 
-- [?] Pia Bereuther 
+- [ ] Pia Bereuter 
 - [x] Fiona Tiefenbacher 
 - [x] Friedrich Striewski 
 - [x] Elia Ferrari
@@ -339,33 +339,132 @@ FHNW:
 
 swisstopo:
 
-- [ ] Get an ETA from IT
+- [x] Get an ETA from IT --> Next sprint ending 07.03.2023
 
 FHNW:
 
-- [ ] Prepare slides for status report (28.02.2022)
-- [ ] answer GovTech Hackathon email
+- [x] Prepare slides for status report (28.02.2023)
+- [x] answer GovTech Hackathon email
 
 
 *Next meeting:*
 
 -06.03.2023 1400 Teams 
 
-### Meeting 06.03.2023 1400-1430
+### Meeting 06.03.2023 14:15-14:45
 
 *Microsoft Teams meeting*
 siehe Einladung
 
 *Participants :*
 FHNW: 
-- [ ] Pia Bereuther 
+- [ ] Pia Bereuter 
+- [x] Fiona Tiefenbacher 
+- [ ] Friedrich Striewski 
+- [x] Elia Ferrari
+
+swisstopo:
+- [x] David Oesch
+- [x] Pasquale Di Donato
+- [ ] Tanja Humar
+
+*Status*
+
+KOGIS:
+
+- Infra access should be available tomorrow 07.03.2023
+- Fix abstract and keywords concatenation in scraper
+-  
+
+FHNW:
+
+- 2 Challenges for the GeoHack (https://github.com/FHNW-IVGI/Geohack-Geoharvester)
+- modified backend for GeoHack, so that the participants have easier access --> no docker, no redis just pandas dataframe, only WFS are loaded otherwise response to slow (~3s)
+- Redis limited output datasets are 10, will be increased
+- Tokenization does not work properly, especially search query with more than one word, is going to be analized and adjusted if possible
+- further frontend development is on a pause, and so is fiona (ca. for the next 3 weeks)
+
+*Next Steps:*
+
+swisstopo:
+
+- [x] To be fixed: missing layers (https://github.com/davidoesch/geoservice_harvester_poc/issues/31). Dave available or FHNW?
+- [x] Provide info to access the infra
+
+FHNW:
+
+- [ ] tbd
+
+*Next meeting:*
+
+-20.03.2023 1400 Teams 
+
+### Meeting 20.03.2023 14:00-14:30
+
+*Microsoft Teams meeting*
+siehe Einladung
+
+*Participants :*
+FHNW: 
+- [ ] Pia Bereuter 
 - [ ] Fiona Tiefenbacher 
 - [ ] Friedrich Striewski 
 - [ ] Elia Ferrari
 
 swisstopo:
-- [ ] David Oesch
+- [x] David Oesch
 - [ ] Pasquale Di Donato
+- [ ] Tanja Humar
+
+*Status*
+
+KOGIS:
+
+- Infra is available. Details sent to Friedrich 
+- Some nice improvements to the GeoHarvester  
+   - open in QGIS and ArcGIS Pro
+   - fixed Tree 
+   - added google index API https://github.com/davidoesch/geoservice_harvester_poc/commit/2b5110f33629326b9011f966bae3defbf8a572e4
+   - added zoomlevel calculation https://github.com/davidoesch/geoservice_harvester_poc/commit/5737b0bd112fb145858227cbb8cf7258267e3cc9
+   - speed up search with using PapaParseJS https://github.com/davidoesch/geoservice_harvester_poc/commit/4f8e0a6302fe48e1ae59614eeb5a651ce6fb28d0
+   - added google search console (personal credentials of @davidoesch) https://github.com/davidoesch/geoservice_harvester_poc/commit/e856fa2d9a13b5bf6065e305e0ccb788120ac7e8 with client secret https://github.com/davidoesch/geoservice_harvester_poc/commit/91353f05f028a491b56578c3f278976d8ed4df80
+   - added shortened  map.geo.admin.ch URLS, due to the time for generation,  the GA runtime exceeds 360min therefore uncommented https://github.com/davidoesch/geoservice_harvester_poc/commit/6d1f8055ed02935bbd3d95ea7b0485e73e54fa7d needs to be added when it is run ona propoer infra. CSV will be way smaller
+   - nice Search interface and loading wheel https://github.com/davidoesch/geoservice_harvester_poc/commit/b08625cbfe70a90f126a1f1edefe84be25a85493
+
+FHNW:
+
+-
+
+*Next Steps:*
+
+swisstopo:
+
+- [ ] tbd
+
+FHNW:
+
+- [ ] tbd
+
+
+*Next meeting:*
+
+-17.04.2023 1400 Teams 
+
+### Meeting 17.04.2023 14:00-14:30
+
+*Microsoft Teams meeting*
+siehe Einladung
+
+*Participants :*
+FHNW: 
+- [x] Pia Bereuter 
+- [ ] Fiona Tiefenbacher 
+- [ ] Friedrich Striewski 
+- [x] Elia Ferrari
+
+swisstopo:
+- [ ] David Oesch
+- [x] Pasquale Di Donato
 - [ ] Tanja Humar
 
 *Status*
@@ -382,54 +481,20 @@ FHNW:
 
 swisstopo:
 
-- [ ] tbd
+- [ ] DNS?
+- [ ] Spec API
+- [ ] Spec GUI
 
 FHNW:
 
-- [ ] tbd
-
-*Next meeting:*
-
--XX.X.2023 1400 Teams 
-
-### Meeting xx.xx.2023 1400-1430
-
-*Microsoft Teams meeting*
-siehe Einladung
-
-*Participants :*
-FHNW: 
-- [ ] Pia Bereuther 
-- [ ] Fiona Tiefenbacher 
-- [ ] Friedrich Striewski 
-- [ ] Elia Ferrari
-
-swisstopo:
-- [ ] David Oesch
-- [ ] Pasquale Di Donato
-- [ ] Tanja Humar
-
-*Status*
-
-KOGIS:
-
-- 
-
-FHNW:
-
--
-
-*Next Steps:*
-
-swisstopo:
-
-- [ ] tbd
-
-FHNW:
-
-- [ ] tbd
+- [ ] HTTPS ?
+- [ ] Use geoservices_CH.CSV as data source (if not already the case)
+- [ ] Provide a unique _getData_ endpoint. The endpoint returns all data (excepted "UPDATE", Which is overall empty). Need to support pagination. This endpoint should also support filtering on service provider and/or service type
+- [ ] Provide an endpoint _{datasetID}_. The endpoint provides details on one specific dataset. It could be used also by the GUI (see mockups)
+- [ ] Is it possible to "overwrite" the fields labels? E.g. "Provider" instead of "OWNER"
+- [ ] Check/Improve search --> See https://davidoesch.github.io/geoservice_harvester_poc/ 
 
 
 *Next meeting:*
 
--XX.X.2023 1400 Teams 
+-02.05.2023 09:30 Teams 
