@@ -1,10 +1,12 @@
-# Question catalogue
+# Conceptual thoughts
+
+## Question catalogue
 
 ![](figures/interface_questions.PNG)
 
-# Personas
+## Personas
 
-## Bulk-User
+### Bulk-User
 
 ![](figures/persona_bulkuser.PNG)
 
@@ -12,7 +14,10 @@
 
 ![](figures/persona_bulkuser2.PNG)
 
-## Entwicklerin
+---
+
+
+### Entwicklerin
 
 ![](figures/persona_entwicklerin.PNG)
 
@@ -20,7 +25,10 @@
 
 ![](figures/persona_entwicklerin2.PNG)
 
-## Datenbereitsteller
+---
+
+
+### Datenbereitsteller
 
 ![](figures/persona_datenbereitsteller.PNG)
 
@@ -28,7 +36,10 @@
 
 ![](figures/persona_datenbereitsteller2.PNG)
 
-## Gelegenheitsnutzerin
+---
+
+
+### Gelegenheitsnutzerin
 
 ![](figures/persona_gelegenheitsnutzerin.PNG)
 
@@ -36,7 +47,9 @@
 
 ![](figures/persona_gelegenheitsnutzerin2.PNG)
 
-## Laie
+---
+
+### Laie
 
 ![](figures/persona_laie.png)
 
@@ -44,8 +57,9 @@
 
 ![](figures/persona_laie2.png)
 
+---
 
-# Wireframes
+## Wireframes
 
 ![](figures/interface_wireframes1.PNG)
 
@@ -53,4 +67,28 @@
 
 ![](figures/interface_wireframes3.PNG)
 
-feel free to discuss and leave a comment.
+
+# GUI <-> Script Matching
+
+Scripts are saved in `client\src\components`.
+
+![](figures/script_matching.PNG)
+
+
+# GUI <-> Element Matching
+
+## MenuBar
+
+![](figures/menubar_matching.PNG)
+
+## ServiceTable
+
+![](figures/servicetable_matching.PNG)
+
+## ServiceRow
+
+![](figures/servicerow_matching.PNG)
+
+## SubRow
+
+![](figures/subrow_matching.PNG)
