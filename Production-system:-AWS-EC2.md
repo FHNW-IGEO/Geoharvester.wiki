@@ -1,7 +1,9 @@
 # AWS EC2
+The production system runs on an AWS EC2 instance using Ubuntu. The first part of this guide describes how to set up this instance from scratch. The second part how to deploy updates.
+
 
 ## A. Set up instance from scratch
-A rough howto that decribes the necessary steps to set up an EC2 instance and deploy Geoharvester to it. For connecting to a running instance (e.g. to update the code, see below)
+A rough howto that describes the necessary steps to set up an EC2 instance and deploy Geoharvester to it. For connecting to a running instance (e.g. to update the code, see below)
 
 ### 1. Get an instance up and running
 Requirements: Access to the AWS console, IAM Account . This needs to be provisioned by Swisstopo.
@@ -62,7 +64,7 @@ Instance is like a fresh ubuntu machine, so all required dependencies need to be
 - See e.g. https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04
 - From frontend folder run `npm run build` to build the frontend as static files.
 
-#### Docker
+#### Docker & Backend
 - See e.g. https://docs.docker.com/engine/install/ubuntu/ for installation
 - If you get a permission denied error when trying to start docker, follow this [guide](https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket):   
 - Exit the connection and reconnect to apply changes
@@ -85,6 +87,13 @@ We are not running the frontend as process (like you do during development) but 
 - Create a new folder on the instance: `mkdir /var/www/html/react/`
 - Copy files: `sudo cp -r /var/www/Geoharvester/client/build/* /var/www/html/react/`
 - Set permissions: `chown -R www-data:www-data /var/www/html/react`
+
+#### Curl & Cron
+Github actions are used (in the project repository) to run the scraper and create a geoservices.csv file at fixed time intervals. To copy (download) such a file automatically to the server we use a cronjob. 
+- Install curl on the system with `sudo apt install curl`and verify with `curl -V`
+- Install cron `apt-get install cron`
+- Execute `crontab -e` then add this line `0 7 * * 1 curl -o /var/www/Geoharvester/server/app/tmp/geoservices_CH.csv  https://raw.githubusercontent.com/FHNW-IVGI/Geoharvester/main/scraper/data/geoservices_CH.csv` as well as an **empty line** beneath it.
+- The cron job will execute at the defined time and download the file.
 
 ---
 
