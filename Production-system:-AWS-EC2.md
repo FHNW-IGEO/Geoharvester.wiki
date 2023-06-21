@@ -95,7 +95,8 @@ Github actions are used (in the project repository) to run the scraper and creat
 - Execute `crontab -e` then add this line `0 7 * * 1 curl -o /var/www/Geoharvester/server/app/tmp/geoservices_CH.csv  https://raw.githubusercontent.com/FHNW-IVGI/Geoharvester/main/scraper/data/geoservices_CH.csv` as well as an **empty line** beneath it.
 - The cron job will execute at the defined time and download the file.
 
-#### NLP models / spacey
+#### NLP models / spacy
+We need the language packs for preprocessing the data. Without this, the csv parsing and ingestion might fail.
 - Install pip (`sudo apt install python3-pip`) and python if needed.
 - Install dependency `pip install "spacy~=3.3.1`. This should also install `spacy-legacy==3.0.12`, verify with pip freeze.
 - Install language packs: `python3 -m spacy download en_core_web_sm && python3 -m spacy download fr_core_news_sm && python3 -m spacy download de_core_news_sm && python3 -m spacy download it_core_news_sm`
