@@ -85,11 +85,13 @@ Instance is like a fresh ubuntu machine, so all required dependencies need to be
 
 ```
         server {
-                listen 80;
-                listen [::]:80;
+                listen 443 ssl;
                 server_name 3.76.227.122;
                 root /var/www/html/react;
                 index index.html index.htm;
+                ssl_certificate     /var/www/geoharvester.ch.crt;
+                ssl_certificate_key /var/www/myserver.key;
+                ssl_protocols       TLSv1 TLSv1.1 TLSv1.2 TLSv1.3;
                 location / {
                         try_files $uri $uri/ /index.html;
                 }
@@ -100,6 +102,7 @@ Instance is like a fresh ubuntu machine, so all required dependencies need to be
                 }
         }
 ```
+- If you don`t have the certificate and key, they need to be generated with Gandi and the help of swisstopo. Make sure they are on the machine in the path specified.
 
 #### Frontend
 We are not running the frontend as process (like you do during development) but instead serve static files with NGINX. Unfortunately we cannot use the build folder (see above) directly but have to copy the files to another location. **For frontend (code) updates** make sure to build the files and copy them to this new location, otherwise your update will not be reflected on the server.
