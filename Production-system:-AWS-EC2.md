@@ -81,6 +81,25 @@ Instance is like a fresh ubuntu machine, so all required dependencies need to be
 - Adjust the server name, it should be the public IP you get from AWS console
 - Restart nxing to apply changes: `sudo service nginx restart`
 - You can view the logs with `cat /var/log/nginx/error.log`
+- default file:
+
+```
+        server {
+                listen 80;
+                listen [::]:80;
+                server_name 3.76.227.122;
+                root /var/www/html/react;
+                index index.html index.htm;
+                location / {
+                        try_files $uri $uri/ /index.html;
+                }
+                location ^~ /api/ {
+                        proxy_pass http://127.0.0.1:8000;
+                        proxy_redirect off;
+                        proxy_http_version 1.1;
+                }
+        }
+```
 
 #### Frontend
 We are not running the frontend as process (like you do during development) but instead serve static files with NGINX. Unfortunately we cannot use the build folder (see above) directly but have to copy the files to another location. **For frontend (code) updates** make sure to build the files and copy them to this new location, otherwise your update will not be reflected on the server.
