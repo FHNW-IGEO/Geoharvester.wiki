@@ -1,10 +1,8 @@
-# User Guide
 
 ## A. Suche/ Search/ 
-![Landing](https://github.com/FHNW-IVGI/Geoharvester/assets/36440175/98c01af4-72e6-46de-aa74-85d0fd075dae)
 
 <details open>
-<summary>Deutsch</summary>
+<summary><h3>Deutsch</h3></summary>
 <br>
 
 **1. Menü:** Das Menü enthält Links zur Dokumentation, zum Impressum, zur API sowie die Möglichkeit die Sprache der GUI zu ändern. Aktuell wird die Spracheinstellung der GUI auch als Suchsprache benutzt, d.h. die Suchemaschine nimmt an, dass es sich um englische Begriffe im Suchfeld handelt, wenn die GUI auf Englisch gestellt ist.
@@ -25,17 +23,17 @@
 <details>
 <summary>Français</summary>
 <br>
-Well, you asked for it!
+tbd
 </details>
 
 <details>
 <summary>L'italiano</summary>
 <br>
-Well, you asked for it!
+tbd
 </details>
 
 <details>
-<summary>English</summary>
+<summary><h3>English</h3></summary>
 <br>
 
 **1. Menu:** The menu links to the documentation and API. You can also toggle the language of the GUI here. This setting is also used for the search language. For instance, if the GUI is set to French, the search engine assumes that you search with French terms in the search field.
@@ -50,11 +48,16 @@ Well, you asked for it!
 
 <br>
 
-**4. Service filter** (WFS, WMS, WMTS): Filter for a specific service. This filter can be used in combination with other filters ("AND logic") 
-**4. Filter für Dienste** (WFS, WMS, WMTS): Dieser Filter kann alleine, oder in Kombination mit dem Suchfeld oder dem Anbieter -Filter verwendet werden ("AND-Logik").
+**4. Service filter** (WFS, WMS, WMTS): Filter for a specific service. This filter can be used in combination with other filters ("AND logic").
 </details>
+
+![Landing](https://github.com/FHNW-IVGI/Geoharvester/assets/36440175/98c01af4-72e6-46de-aa74-85d0fd075dae)
+
+
 ----
-## B. Resultate/ Results / 
+
+## B. Resultate/ Results 
+
 ![Search1](https://github.com/FHNW-IVGI/Geoharvester/assets/36440175/77f5dd84-1096-42ca-8023-7d994cfa211b)
 
 
