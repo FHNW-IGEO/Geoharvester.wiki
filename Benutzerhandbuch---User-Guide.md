@@ -14,15 +14,11 @@
 **4. Filter für Dienste:** (WFS, WMS, WMTS): Dieser Filter kann alleine, oder in Kombination mit dem Suchfeld oder dem Anbieter -Filter verwendet werden ("AND-Logik").
 </details>
 
----
-
 <details>
 <summary>Français</summary>
 <br>
 tbd
 </details>
-
----
 
 <details>
 <summary>L'italiano</summary>
@@ -30,7 +26,6 @@ tbd
 tbd
 </details>
 
----
 <details>
 <summary><h3>English</h3></summary>
 <br>
@@ -67,8 +62,6 @@ tbd
 
 </details>
 
----
-
 <details>
 <summary><h3>English</h3></summary>
 <br>
@@ -89,4 +82,30 @@ tbd
 
 ---
 ## C. Details/ Details/ 
+
+
+<details>
+<summary><h3>Deutsch</h3></summary>
+<br>
+
+**1. Details:** Details zum Datensatz.
+
+**2. Anzeige:** Zeigt den Datensatz auf Swisstopo Mapgeo an und verlinkt die Legende.
+
+**3. GIS-Export:** Exportiert den Datensatz in ArcGIS oder QGIS. Dieses Feature ist experimentell und funktioniert möglicherweise nicht für den ausgewählten Datensatz.
+
+</details>
+
+<details>
+<summary><h3>English</h3></summary>
+<br>
+
+**1. Details:** Details of the selected dataset.
+
+**2. Display dataset:** Displays dataset in Swisstopo`s Mapgeo portal and links to the legend.
+
+**3. GIS export:** Export the dataset to a (desktop) GIS. This is an experimental feature that might not work for the selected dataset.
+
+</details>
+
 ![Search2](https://github.com/FHNW-IVGI/Geoharvester/assets/36440175/8a799a40-7648-4f21-bccf-996756e0eb95)
