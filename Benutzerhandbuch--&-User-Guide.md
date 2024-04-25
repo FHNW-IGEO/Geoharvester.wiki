@@ -1,5 +1,5 @@
 
-## A. Suche/ Search/ 
+## A. Suche / Search 
 
 <details>
 <summary><h3>Deutsch</h3></summary>
@@ -44,7 +44,7 @@ tbd
 
 ----
 
-## B. Resultate/ Results 
+## B. Resultate / Results 
 
 <details>
 <summary><h3>Deutsch</h3></summary>
@@ -81,7 +81,7 @@ tbd
 
 
 ---
-## C. Details/ Details/ 
+## C. Details
 
 
 <details>
