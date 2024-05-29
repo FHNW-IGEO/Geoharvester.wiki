@@ -78,6 +78,7 @@ Instance is like a fresh ubuntu machine, so all required dependencies need to be
 #### Nginx
 - Install with `sudo apt install nginx`
 - Add (new) config to `/etc/nginx/sites-enabled/` on instance
+- Make sure that in the file /etc/nginx/nginx.conf there is no conflicting definition (this will give an error when restarting nginx). If there is a http server defined, it should include this line, so that the definition from sites-enabled is loaded `include /etc/nginx/sites-enabled/*;`
 - Adjust the server name, it should be the public IP you get from AWS console
 - Restart nxing to apply changes: `sudo service nginx restart`
 - You can view the logs with `cat /var/log/nginx/error.log`
